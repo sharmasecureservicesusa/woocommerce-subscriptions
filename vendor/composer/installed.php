@@ -1,0 +1,41 @@
+<?php return array(
+    'root' => array(
+        'name' => 'woocommerce/woocommerce-subscriptions',
+        'pretty_version' => 'dev-release/9.6.0',
+        'version' => 'dev-release/9.6.0',
+        'reference' => 'fd6e4935667eccb6e2df1ad49ab1ff6315f4f129',
+        'type' => 'wordpress-plugin',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'dev' => false,
+    ),
+    'versions' => array(
+        'automattic/jetpack-constants' => array(
+            'pretty_version' => 'v3.0.12',
+            'version' => '3.0.12.0',
+            'reference' => '672be0a51baadfc6eee0ffd3bf8e9db691a8ab27',
+            'type' => 'jetpack-library',
+            'install_path' => __DIR__ . '/../automattic/jetpack-constants',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'composer/installers' => array(
+            'pretty_version' => 'v2.4.0',
+            'version' => '2.4.0.0',
+            'reference' => 'd4ed731e9e1a7c13de31273d536a718f3dffcb16',
+            'type' => 'composer-plugin',
+            'install_path' => __DIR__ . '/./installers',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'woocommerce/woocommerce-subscriptions' => array(
+            'pretty_version' => 'dev-release/9.6.0',
+            'version' => 'dev-release/9.6.0',
+            'reference' => 'fd6e4935667eccb6e2df1ad49ab1ff6315f4f129',
+            'type' => 'wordpress-plugin',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+    ),
+);
